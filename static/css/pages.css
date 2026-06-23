@@ -1,0 +1,202 @@
+section.page[data-page="1"].branded {
+  background: #ffffff;
+  padding: var(--page-padding-y) var(--page-padding-x);
+}
+
+section.page[data-page="1"].branded::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/background-img-lexops.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(10px);
+  transform: scale(1.05);
+  z-index: 0;
+}
+
+section.page[data-page="1"].branded .page-body {
+  position: relative;
+  z-index: 1;
+}
+
+section.page[data-page="1"] {
+  background: #ffffff;
+  background-image: url("../images/background-img.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: var(--page-padding-y) var(--page-padding-x);
+}
+
+section.page[data-page="1"] div#single-logo-label {
+  padding: 20px 0;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: fit-content;
+}
+
+section.page[data-page="1"] div#single-logo-label img {
+  filter: invert(1) brightness(2) grayscale(1) contrast(900%);
+}
+
+section.page[data-page="1"] div#logo-label {
+  background-color: var(--page-bg);
+  padding: 20px 100px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: -100px;
+  width: fit-content;
+}
+
+section.page[data-page="1"] div#logo-label svg#plus-sign {
+  color: var(--primary);
+}
+
+section.page[data-page="1"] div#logo-label svg#plus-sign.branded {
+  color: var(--dark-gray-text);
+}
+
+section.page[data-page="1"] div.space.branded {
+  height: 720px;
+}
+
+section.page[data-page="1"] div.space.branded-alt {
+  height: 750px;
+}
+
+section.page[data-page="1"] div.space.branded {
+  height: 720px;
+}
+
+section.page[data-page="1"] div#title-and-subtitle {
+  color: var(--page-bg);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+section.page[data-page="1"] div#title-and-subtitle h2 {
+  font-weight: 400;
+}
+
+section.page[data-page="1"] div#title-and-subtitle.branded h2 {
+  font-size: 26px;
+  font-weight: 400;
+}
+
+section.page[data-page="1"] div#prepared-for-and-prepared-on {
+  color: var(--gray-text);
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+section.page[data-page="1"] div#prepared-for-and-prepared-on b {
+  font-weight: 800;
+}
+
+section.page[data-page="1"] div#prepared-on {
+  color: var(--gray-text);
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+section.page[data-page="1"] div#prepared-on {
+  font-weight: 200;
+  text-align: right;
+}
+
+section.page[data-page="4"] img#delivery-footprint-image,
+section.page.alt-footprint img#delivery-footprint-image {
+  margin-left: -60px;
+  width: calc(100% + 120px);
+}
+
+section.page[data-page="n"].branded {
+  background: #ffffff;
+  padding: var(--page-padding-y) var(--page-padding-x);
+}
+
+section.page[data-page="n"].branded::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/background-img-lexops.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(10px);
+  transform: scale(1.05);
+  z-index: 0;
+}
+
+section.page[data-page="n"].branded .page-body {
+  position: relative;
+  z-index: 1;
+}
+
+section.page[data-page="n"] {
+  background: #ffffff;
+  background-image: url("../images/background-img.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: var(--page-padding-y) var(--page-padding-x);
+}
+
+section.page[data-page="n"] div.space {
+  height: 770px;
+}
+
+section.page[data-page="n"] #teams-squared-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+  padding-top: 40px;
+  color: var(--page-bg);
+}
+
+section.page[data-page="n"] #teams-squared-contact img {
+  margin-bottom: 16px;
+  filter: invert(1) brightness(2) grayscale(1) contrast(900%);
+}
+
+section.page[data-page="n"] #teams-squared-contact .company-name {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 8px 0;
+  text-align: center;
+}
+
+section.page[data-page="n"] #teams-squared-contact .address {
+  font-size: 14px;
+  margin: 4px 0;
+  text-align: center;
+  line-height: 1.6;
+  color: var(--gray-text);
+}
+
+section.page[data-page="n"] #teams-squared-contact .country {
+  font-size: 14px;
+  margin: 4px 0;
+  text-align: center;
+  color: var(--gray-text);
+}
+
+section.page[data-page="n"] #teams-squared-contact .email {
+  font-size: 14px;
+  margin: 8px 0 0 0;
+  text-align: center;
+}
+
+section.page[data-page="n"] #teams-squared-contact .email a {
+  color: var(--page-bg);
+}

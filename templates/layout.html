@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Meta tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="static/css/variables.css" />
+    <link rel="stylesheet" href="static/css/paper.css" />
+    <link rel="stylesheet" href="static/css/base.css" />
+    <link rel="stylesheet" href="static/css/typography.css" />
+    <link rel="stylesheet" href="static/css/components.css" />
+    <link rel="stylesheet" href="static/css/tables.css" />
+    <link rel="stylesheet" href="static/css/pages.css" />
+
+    <!-- Title -->
+    <title>{{ page_title }}</title>
+  </head>
+  <body>
+    <main class="document" aria-label="Proposal Document">
+      {% for page in pages %}
+      <!-- Render the page -->
+      {% with page_number=page.number, total_pages=page.total %} {% include
+      page.path %} {% endwith %}
+      <!-- End of page -->
+      {% endfor %}
+    </main>
+  </body>
+</html>

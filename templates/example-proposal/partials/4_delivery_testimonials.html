@@ -1,0 +1,50 @@
+<section class="page" data-page="4">
+  <div class="page-body">
+    <div class="content-section">
+      <h1 class="page-title">Testimonials & Delivery Footprint</h1>
+
+      <h2 class="page-subtitle">Testimonials</h2>
+
+      <div class="testimonial">
+        <p class="testimonial-text">
+          "Placeholder testimonial. Replace this with a real client quote about
+          communication, responsiveness, and delivery quality."
+        </p>
+        <p class="testimonial-author">
+          <b>Client Name</b>, Title, Company
+        </p>
+      </div>
+
+      <div class="testimonial">
+        <p class="testimonial-text">
+          "Placeholder testimonial. Replace this with a second client quote
+          about the quality of talent and how the team integrated with the
+          firm's culture."
+        </p>
+        <p class="testimonial-author">
+          <b>Client Name</b>, Title, Company
+        </p>
+      </div>
+
+      <h2 class="page-subtitle">Delivery Footprint</h2>
+
+      <p class="body-text">
+        Singapore headquarters, with teams across Sri Lanka, the Philippines,
+        Pakistan, India, Nepal, and South Africa.
+      </p>
+
+      <img
+        id="delivery-footprint-image"
+        src="{{ url_for('static', filename='images/delivery-footprint.avif') }}"
+        alt="Delivery Footprint"
+        class="delivery-footprint-image"
+        width="100%"
+        height="auto"
+      />
+    </div>
+  </div>
+
+  <footer class="page-footer">
+    <div class="page-number">Page {{ page_number }} of {{ total_pages }}</div>
+  </footer>
+</section>

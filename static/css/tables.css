@@ -1,0 +1,202 @@
+.roadmap-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  font-size: 14px;
+  border: 2px solid var(--border);
+}
+
+.roadmap-table thead {
+  background: var(--primary);
+}
+
+.roadmap-table thead th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-size: 17px;
+  border: 1px solid var(--border);
+}
+
+.roadmap-table thead th:first-child {
+  min-width: 150px;
+}
+
+.roadmap-table tbody tr {
+  border-bottom: 1px solid var(--border);
+}
+
+.roadmap-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.roadmap-table tbody tr:nth-child(even) {
+  background: var(--canvas);
+}
+
+.roadmap-table tbody tr:nth-child(odd) {
+  background: var(--page-bg);
+}
+
+.roadmap-table tbody td {
+  padding: 12px;
+  color: var(--text);
+  line-height: 1.6;
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+
+.roadmap-table tbody td:first-child {
+  border-left: 2px solid var(--border);
+  font-weight: 600;
+  color: var(--primary);
+  min-width: 150px;
+}
+
+.roadmap-table tbody td:last-child {
+  border-right: 2px solid var(--border);
+}
+
+.operating-model-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0 20px 0;
+  border: 2px solid var(--border);
+  font-size: 14px;
+}
+
+.operating-model-table thead th {
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.operating-model-table thead th:first-child {
+  min-width: 60px;
+  width: 60px;
+}
+
+.operating-model-table tbody td {
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  line-height: 1.6;
+  vertical-align: top;
+}
+
+.operating-model-table tbody tr:nth-child(even) {
+  background: var(--canvas);
+}
+
+.operating-model-table tbody td:first-child {
+  font-weight: 700;
+  color: var(--primary);
+  text-align: center;
+}
+
+.investment-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  border: 2px solid var(--primary);
+  font-size: 14px;
+}
+
+.investment-table thead th {
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-transform: uppercase;
+  font-size: 17px;
+}
+
+.investment-table tbody td {
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  line-height: 1.6;
+  vertical-align: top;
+}
+
+.investment-table tbody tr:nth-child(even) {
+  background: var(--canvas);
+}
+
+.investment-table tbody tr:last-child {
+  border-top: 2px solid var(--primary);
+}
+
+.investment-total-row {
+  background: var(--primary) !important;
+}
+
+.investment-total-row td {
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 16px;
+}
+
+.investment-table tbody td:last-child {
+  text-align: right;
+  font-weight: 600;
+}
+
+.investment-table .amount-col {
+  width: 200px;
+  text-align: right;
+}
+
+.risks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  border: 2px solid var(--border);
+  font-size: 14px;
+}
+
+.risks-table thead th {
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.risks-table thead th:first-child {
+  min-width: 180px;
+}
+
+.risks-table thead th:nth-child(2) {
+  min-width: 180px;
+}
+
+.risks-table tbody td {
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  line-height: 1.6;
+  vertical-align: top;
+}
+
+.risks-table tbody tr:nth-child(even) {
+  background: var(--canvas);
+}
+
+.risks-table tbody td:first-child {
+  font-weight: 600;
+  color: var(--text);
+}

@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: var(--canvas);
+}
+
+.document {
+  width: 100%;
+  display: grid;
+  gap: 12mm;
+  padding: 12mm 0;
+  justify-items: center;
+}
+
+.page {
+  width: var(--page-width);
+  height: var(--page-height);
+  background: var(--page-bg);
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  padding: var(--page-padding-y) var(--page-padding-x);
+}
+
+.page[data-page="1"],
+.page[data-page="28"] {
+  padding: 0;
+}
+
+.page-body {
+  padding: 0;
+}
+
+.page-footer {
+  padding-top: 6mm;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: var(--gray-text);
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  :root {
+    --canvas: var(--page-bg);
+  }
+
+  body {
+    background: var(--page-bg);
+  }
+
+  .document {
+    padding: 0;
+    gap: 0;
+    margin: 0;
+  }
+
+  .page {
+    border: none;
+    margin: 0;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .page:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}

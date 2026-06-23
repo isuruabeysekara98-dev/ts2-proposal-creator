@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+:root {
+  /* Font */
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+
+  /* Page dimensions */
+  --page-width: 210mm;
+  --page-height: 297mm;
+  --page-padding-y: 16mm;
+  --page-padding-x: 16mm;
+
+  /* Paper colors */
+  --border: #e5e7eb;
+  --canvas: #f3f4f6;
+  --page-bg: #ffffff;
+  --text: #111827;
+  --primary: #633dc0;
+  --light-primary: #785fb8;
+  --secondary: #ffa6fb;
+  --gray-text: #c0c0c0;
+  --dark-gray-text: #525964;
+  --success: #138651;
+  --exclusion-red: #dc2626;
+}
